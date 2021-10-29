@@ -1,1 +1,2 @@
 Welcome to the weather_routing_pi wiki!
+Weather_routing Manual  https://opencpn-manuals.github.io/main/weather_routing/0.1/index.html
